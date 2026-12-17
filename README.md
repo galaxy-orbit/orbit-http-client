@@ -1,15 +1,12 @@
-<div align="center">
-
 # @galaxy-stack/orbit-http-client
 
+[![npm version](https://img.shields.io/npm/v/@galaxy-stack/orbit-http-client.svg)](https://www.npmjs.com/package/@galaxy-stack/orbit-http-client)
+[![docs](https://img.shields.io/badge/docs-galaxy--orbit--framework.vercel.app-blue)](https://galaxy-orbit-framework.vercel.app)
+
+Part of the [Orbit framework](https://github.com/galaxy-orbit/packages) — a NestJS-style backend framework for [Bun](https://bun.sh).
 **Typed HTTP client for Orbit** — fetch wrapper with retries, timeouts, and interceptors.
 
-[![npm version](https://img.shields.io/npm/v/@galaxy-stack/orbit-http-client.svg)](https://www.npmjs.com/package/@galaxy-stack/orbit-http-client)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-</div>
-
-Part of the [Orbit framework](https://github.com/galaxy-orbit/orbit) — a NestJS-style backend framework for [Bun](https://bun.sh).
+Part of the [Orbit framework](https://github.com/galaxy-orbit/packages) — a NestJS-style backend framework for [Bun](https://bun.sh).
 
 ## Installation
 
